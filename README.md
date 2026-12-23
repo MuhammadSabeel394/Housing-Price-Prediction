@@ -110,6 +110,8 @@ streamlit run app.py
 
 **GitHub:** [MuhammadSabeel394](https://github.com/MuhammadSabeel394)
 
+## deploy link -->  https://housing-price-predictiongit-2lyyuvhor5pcqdcaj9lfgq.streamlit.app/?utm_source=chatgpt.com
+
 ## License
 
 This project is created for educational purposes.
